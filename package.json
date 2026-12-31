@@ -32,7 +32,7 @@
         "node": ">=20"
     },
     "dependencies": {
-        "ws": "^8.18.3"
+        "ws": "^8.23.0"
     },
     "devDependencies": {
         "wrangler": "^4.20.0"
